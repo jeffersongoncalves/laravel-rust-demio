@@ -2,6 +2,10 @@
 
 # Laravel Rust Demio
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-demio?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-demio/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-demio/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-demio/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-demio?style=flat-square)](LICENSE.md)
+
 [Demio](https://www.demio.com/) API v1 client for [Laravel for Rust](https://laravel.com/rust): webinar events and dates, registrations and participants.
 
 Rust port of [jeffersongoncalves/laravel-demio](https://github.com/jeffersongoncalves/laravel-demio). The PHP package logs and returns `null` (or `[]`) on failure and throws only on 401; here every failure is an `Err`, with `DemioError::Authentication` for 401.
