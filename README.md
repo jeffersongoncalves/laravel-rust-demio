@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-demio](https://github.com/jeffersongonc
 
 ```toml
 [dependencies]
-laravel-rust-demio = "0.1"
+jeffersongoncalves-laravel-rust-demio = "0.1"
 ```
 
 ```rust
